@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f6f1">
+    <meta name="description" content="Hotel Park u Ivanjici — udoban smeštaj, restoran Vodopad i wellness sadržaji u srcu prirode.">
+    <title>Hotel Park Ivanjica | Odmor u srcu prirode</title>
+    <link rel="stylesheet" href="css/still.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#pocetna" aria-label="Hotel Park — početna">
+                <span class="brand-mark" aria-hidden="true">HP</span>
+                <span class="brand-copy">
+                    <span class="brand-name">Hotel Park</span>
+                    <span class="brand-place">Ivanjica</span>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="menu-toggle-label">Meni</span>
+                <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Glavna navigacija">
+                <a href="#hotel">O hotelu</a>
+                <a href="#sobe">Smeštaj</a>
+                <a href="#restoran">Restoran</a>
+                <a href="#wellness">Wellness</a>
+                <a href="#okolina">Okolina</a>
+                <a class="nav-cta" href="#kontakt">Dobro došli</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="pocetna" aria-labelledby="hero-title">
+            <img class="hero-image" src="slike/hotel_naslovna.png" alt="Hotel Park okružen zelenilom u centru Ivanjice">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <p class="eyebrow hero-eyebrow"><span></span> Dobro došli u Hotel Park</p>
+                <h1 id="hero-title">Vaš mir, u srcu <em>prirode.</em></h1>
+                <p class="hero-description">Otkrijte toplinu Ivanjice, udoban smeštaj i trenutke za pamćenje.</p>
+                <a class="button button-light" href="#hotel">Otkrijte hotel <span aria-hidden="true">↘</span></a>
+            </div>
+            <div class="hero-caption"><span>43°34' N</span><span class="caption-line"></span><span>Ivanjica, Srbija</span></div>
+        </section>
+
+        <section class="intro section-wrap" id="hotel" aria-labelledby="intro-title">
+            <div class="intro-label">
+                <span class="eyebrow">Mesto za predah</span>
+                <span class="label-rule"></span>
+                <span class="label-note">01 / HOTEL PARK</span>
+            </div>
+            <div class="intro-copy">
+                <h2 id="intro-title">Usporite. Uživajte.<br><em>Osećajte se kao kod kuće.</em></h2>
+                <p>U samom centru Ivanjice, Hotel Park spaja udobnost savremenog boravka i jednostavnu lepotu prirode koja nas okružuje. Bilo da ste ovde zbog odmora ili poslovnog putovanja, svaki detalj je tu da vam boravak učini prijatnim.</p>
+                <p>Na raspolaganju su vam 62 sobe, tri standardna apartmana i jedan luksuzni apartman, uz usluge koje čine da se osećate zbrinuto tokom celog dana.</p>
+                <a class="text-link" href="#sobe">Upoznajte naš smeštaj <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="intro-aside">
+                <div class="stat-number">62</div>
+                <p>udobne sobe<br>za vaš boravak</p>
+                <span class="aside-leaf" aria-hidden="true">✳</span>
+            </div>
+        </section>
+
+        <section class="stay-section" id="sobe" aria-labelledby="stay-title">
+            <div class="section-wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Prostor za odmor</p>
+                        <h2 id="stay-title">Smeštaj koji <em>prija.</em></h2>
+                    </div>
+                    <p class="section-lead">Od prijatnih soba do prostranih apartmana — pronađite svoj kutak za odmor.</p>
+                </div>
+
+                <div class="gallery" data-gallery aria-label="Galerija smeštaja">
+                    <div class="gallery-main">
+                        <div class="gallery-slides" aria-live="polite">
+                            <figure class="gallery-slide">
+                                <img src="apartmani/apartman_1.jpg" alt="Spavaća soba apartmana">
+                                <figcaption><span>01</span> Spavaća soba apartmana</figcaption>
+                            </figure>
+                            <figure class="gallery-slide" hidden>
+                                <img src="apartmani/apartman_2.jpg" alt="Udoban enterijer apartmana">
+                                <figcaption><span>02</span> Udobnost u svakom detalju</figcaption>
+                            </figure>
+                            <figure class="gallery-slide" hidden>
+                                <img src="apartmani/apartman_3.jpeg" alt="Apartman na trećem spratu">
+                                <figcaption><span>03</span> Apartman na trećem spratu</figcaption>
+                            </figure>
+                            <figure class="gallery-slide" hidden>
+                                <img src="apartmani/apartman_4.jpg" alt="Enterijer luksuznog apartmana">
+                                <figcaption><span>04</span> Luksuzni apartman</figcaption>
+                            </figure>
+                            <figure class="gallery-slide" hidden>
+                                <img src="apartmani/apartman_5.jpg" alt="Enterijer standardnog apartmana">
+                                <figcaption><span>05</span> Standardni apartman</figcaption>
+                            </figure>
+                            <figure class="gallery-slide" hidden>
+                                <img src="apartmani/dvokrevetna_soba_1.jpg" alt="Dvokrevetna soba">
+                                <figcaption><span>06</span> Dvokrevetna soba</figcaption>
+                            </figure>
+                        </div>
+                        <div class="gallery-controls">
+                            <span class="gallery-count" data-gallery-count>01 <span>/ 06</span></span>
+                            <div class="gallery-arrows">
+                                <button type="button" data-gallery-step="-1" aria-label="Prethodna fotografija">←</button>
+                                <button type="button" data-gallery-step="1" aria-label="Sledeća fotografija">→</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-thumbnails" aria-label="Izaberite fotografiju">
+                        <button class="gallery-thumb is-active" type="button" data-gallery-index="0" aria-label="Prikaži fotografiju 1: spavaća soba apartmana" aria-pressed="true"><img src="apartmani/apartman_1_ris.jpg" alt=""></button>
+                        <button class="gallery-thumb" type="button" data-gallery-index="1" aria-label="Prikaži fotografiju 2: enterijer apartmana" aria-pressed="false"><img src="apartmani/apartman_2_res.jpg" alt=""></button>
+                        <button class="gallery-thumb" type="button" data-gallery-index="2" aria-label="Prikaži fotografiju 3: apartman na trećem spratu" aria-pressed="false"><img src="apartmani/apartman_3.jpeg" alt=""></button>
+                        <button class="gallery-thumb" type="button" data-gallery-index="3" aria-label="Prikaži fotografiju 4: luksuzni apartman" aria-pressed="false"><img src="apartmani/apartman_4.jpg" alt=""></button>
+                        <button class="gallery-thumb" type="button" data-gallery-index="4" aria-label="Prikaži fotografiju 5: standardni apartman" aria-pressed="false"><img src="apartmani/apartman_5.jpg" alt=""></button>
+                        <button class="gallery-thumb" type="button" data-gallery-index="5" aria-label="Prikaži fotografiju 6: dvokrevetna soba" aria-pressed="false"><img src="apartmani/dvokrevetna_soba_1.jpg" alt=""></button>
+                    </div>
+                </div>
+                <div class="stay-features">
+                    <span>01 <b>62 sobe</b></span>
+                    <span>02 <b>3 standardna apartmana</b></span>
+                    <span>03 <b>1 luksuzni apartman</b></span>
+                    <span>04 <b>Usluga tokom 24 sata</b></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="restaurant-section section-wrap" id="restoran" aria-labelledby="restaurant-title">
+            <div class="restaurant-image">
+                <img src="Vodopad/vodopad_1.jpg" alt="Restoran Vodopad na obali reke Moravice">
+                <span class="image-stamp">Ukusi našeg kraja</span>
+            </div>
+            <div class="restaurant-copy">
+                <p class="eyebrow">Za stolom, zajedno</p>
+                <h2 id="restaurant-title">Restoran <em>Vodopad</em></h2>
+                <p>Smešten na obali reke Moravice, u samom centru grada, restoran Vodopad pruža prijatan ambijent za obrok, susret i posebne prilike.</p>
+                <a class="text-link" href="#kontakt">Uživajte u Ivanjici <span aria-hidden="true">→</span></a>
+                <div class="restaurant-detail"><span class="detail-icon" aria-hidden="true">✳</span><span>Uz reku Moravicu<br><b>Centar Ivanjice</b></span></div>
+            </div>
+        </section>
+
+        <section class="wellness-section" id="wellness" aria-labelledby="wellness-title">
+            <div class="section-wrap wellness-inner">
+                <div class="wellness-copy">
+                    <p class="eyebrow">Vreme samo za vas</p>
+                    <h2 id="wellness-title">Odmorite telo.<br><em>Umirite misli.</em></h2>
+                    <p>Uživajte u opuštajućoj atmosferi hotelskog bazena i odvojite vreme za pravi predah.</p>
+                    <a class="button button-outline" href="#kontakt">Otkrijte više <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="wellness-image">
+                    <img src="bazen/bazen_1.jpg" alt="Unutrašnji bazen i wellness prostor hotela">
+                    <span class="wellness-image-caption">Trenutak mira, svaki dan.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="surroundings-section section-wrap" id="okolina" aria-labelledby="surroundings-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Istražite kraj</p>
+                    <h2 id="surroundings-title">Priroda nadohvat <em>ruke.</em></h2>
+                </div>
+                <p class="section-lead">Ivanjica vas poziva da usporite, udahnete duboko i krenete u susret lepotama ovog kraja.</p>
+            </div>
+            <div class="surroundings-grid">
+                <figure class="surrounding-card surrounding-card-large">
+                    <img src="Vodopad/vodopad_2.jpg" alt="Vodopad okružen prirodom u okolini Ivanjice" loading="lazy">
+                    <figcaption><span>Prirodne lepote</span><b>Otkrijte čari Moravice</b></figcaption>
+                </figure>
+                <figure class="surrounding-card">
+                    <img src="slike/ivanjica5.jpg" alt="Večernji pogled na Ivanjicu" loading="lazy">
+                    <figcaption><span>Grad u koji se vraćate</span><b>Upoznajte Ivanjicu</b></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="closing-banner" id="kontakt" aria-labelledby="closing-title">
+            <div class="closing-content">
+                <p class="eyebrow">Vaš boravak počinje ovde</p>
+                <h2 id="closing-title">Radujemo se vašem <em>dolasku.</em></h2>
+                <p>Pronađite nas u centru Ivanjice i dopustite da vaš odmor počne.</p>
+                <a class="button button-light" href="#pocetna">Hotel Park, Ivanjica <span aria-hidden="true">↑</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#pocetna">
+            <span class="brand-mark" aria-hidden="true">HP</span>
+            <span class="brand-copy"><span class="brand-name">Hotel Park</span><span class="brand-place">Ivanjica</span></span>
+        </a>
+        <p>Udobnost i priroda, u srcu Ivanjice.</p>
+        <span class="footer-copyright">© <span data-current-year></span> Hotel Park Ivanjica</span>
+    </footer>
+    <script src="js/functions.js"></script>
+</body>
+</html>
