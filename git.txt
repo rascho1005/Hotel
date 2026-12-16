@@ -1,0 +1,164 @@
+Naravno, evo svih naredbi koje smo danas koristili, poređanih po redosledu izvršavanja, sa objašnjenjem za svaku.
+
+1. Ulazak u direktorijum projekta
+
+```bash
+cd ~/OneDrive/Desktop/vezbe/Site_2
+```
+
+Objašnjenje: Prebacuje terminal u direktorijum projekta. `~` predstavlja vaš korisnički direktorijum (odgovara `C:\Users\xMx`), a `/` je 
+Unix format putanje. U Git Bash-u se ne koristi `C:\...` sa obrnutim crtama.
+
+
+
+ 2. Provera trenutne putanje
+```bash
+pwd  -- print working directory
+```
+Objašnjenje: Prikazuje punu putanju trenutnog direktorijuma. Koristi se za proveru da li ste uspešno ušli u pravi direktorijum.
+
+
+ 3. Inicijalizacija Git repozitorijuma
+```bash
+git init
+```
+Objašnjenje: Kreira novi Git repozitorijum u trenutnom direktorijumu. Ova komanda se izvršava samo jednom po projektu
+i stvara skriveni `.git` direktorijum koji čuva svu istoriju.
+
+
+
+ 4. Dodavanje svih datoteka u staging zonu
+```bash
+git add .
+```
+Objašnjenje: Dodaje sve izmenjene i nove datoteke u trenutnom direktorijumu u staging zonu (pripremnu zonu), spremne za commit. 
+Tačka `.` znači „sve u trenutnom direktorijumu i poddirektorijumima".
+
+
+
+ 5. Commit izmena
+```bash
+git commit -m "Initial commit"
+```
+Objašnjenje: Snima sve datoteke iz staging zone kao novu verziju u lokalnu istoriju Git-a. `-m` označava poruku commita, 
+a tekst u navodnicima je opis izmene. Obratite pažnju: `commit` ima dva `m`, a iza `-m` ne sme biti razmaka.
+
+
+
+ 6. Povezivanje sa GitHub repozitorijumom
+```bash
+git remote add origin https://github.com/rascho1005/Hotel.git
+```
+Objašnjenje: Povezuje lokalni repozitorijum sa udaljenim GitHub repozitorijumom. `origin` je podrazumevano ime za udaljeni 
+repozitorijum, a URL je adresa vašeg GitHub repozitorijuma.
+
+
+
+ 7. Promena imena grane (ako je potrebno)
+```bash
+git branch -M main
+```
+Objašnjenje: Preimenuje trenutnu granu u `main`. GitHub podrazumevano koristi `main` kao glavnu granu, pa je ovo potrebno 
+ako je vaša lokalna grana drugačijeg imena (npr. `master`).
+
+
+
+ 8. Brisanje sačuvanih akreditiva (kada token istekne)
+```bash
+echo "protocol=https`nhost=github.com" | git credential-manager erase
+```
+Objašnjenje: Briše sačuvane GitHub akreditive iz Windows Credential Manager-a. Koristi se kada stari token istekne ili
+kada autentifikacija ne uspeva. Obratite pažnju na znak `=` i `` `n `` (novi red) — česte greške u kucanju su `-` umesto `=`.
+
+
+
+ 9. Konfiguracija credential helper-a
+```bash
+git config --global credential.helper manager
+```
+Objašnjenje: Postavlja Git Credential Manager kao alat za upravljanje akreditivima. Omogućava automatsko čuvanje tokena 
+i prijavu putem browsera (OAuth).
+
+
+
+ 10. Push na GitHub
+```bash
+git push -u origin main
+```
+Objašnjenje: Šalje lokalne commit-ove na udaljeni repozitorijum `origin`, na granu `main`. `-u` uspostavlja vezu praćenja
+ (tracking) između lokalne i udaljene grane, pa će ubuduće biti dovoljno samo `git push`.
+
+
+
+ 11. Provera istorije commit-ova
+
+```bash
+git log --oneline
+```
+
+Objašnjenje: Prikazuje listu commit-ova u skraćenom formatu (jedan red po commitu). Korisno za brzu proveru šta je commit-ovano.
+
+
+
+ 12. Provera datoteka koje Git prati
+
+```bash
+git ls-files
+```
+
+Objašnjenje: Prikazuje listu svih datoteka koje Git trenutno prati u repozitorijumu.
+
+
+
+ 13. Kreiranje .gitignore datoteke
+
+```bash
+touch .gitignore
+```
+
+Objašnjenje: Kreira praznu `.gitignore` datoteku u trenutnom direktorijumu. U nju se upisuju pravila za datoteke 
+koje Git treba da ignoriše (npr. `node_modules/`, `.env`, `__pycache__/`).
+
+
+
+ 14. Uklanjanje datoteke iz praćenja (ako je već push-ovana)
+
+```bash
+git rm --cached naziv_datoteke
+```
+
+Objašnjenje: Uklanja datoteku iz Git praćenja, ali je ne briše sa diska. Koristi se kada ste greškom push-ovali 
+datoteku koju ste naknadno dodali u `.gitignore`.
+
+
+
+ 15. Ručno brisanje akreditiva putem Windows-a (alternativa)
+
+```bash
+cmdkey /delete:LegacyGeneric:target=git:https://github.com
+```
+
+Objašnjenje: Windows komanda koja briše sačuvane GitHub akreditive iz Credential Manager-a. 
+Koristi se ako `git credential-manager erase` ne uspe.
+
+
+
+ Rezime toka rada (najčešći sled)
+
+```bash
+# Prvi put (samo jednom po projektu)
+cd ~/OneDrive/Desktop/vezbe/Site_2
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/rascho1005/Hotel.git
+git branch -M main
+git push -u origin main
+
+# Svaki sledeći put kada menjate kod
+git add .
+git commit -m "opis izmene"
+git push
+```
+
+Ako želite, mogu vam napraviti i kratku „cheat sheet" verziju koju možete sačuvati kao tekstualni fajl za brzu referencu.
